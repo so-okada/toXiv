@@ -25,7 +25,6 @@ scripts and arXiv RSS feeds. toXiv is not affiliated with arXiv.
 	- toXiv_format.py
 	- toXiv_daily_feed.py 	
 	- extended_date_match.py
-	- Semantic_Scholar_url.py
 	- arXiv_feed_parser.py
 	- toXiv_variables.py
 
